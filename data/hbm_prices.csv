@@ -218,3 +218,6 @@ date,source,item,capacity_gb,price_usd,price_per_gb,unit,change_pct,d30_pct,yoy_
 2026-12-04,memoryindex,HBM3-24G,24,200.4,8.35,USD / stack,0.05,0.28,4,Silicon Analysts HBM pricing table,2026-07,
 2026-12-04,memoryindex,HBM3E-36G,36,2101,58.36,USD / stack,0.45,0.23,14,TrendForce citing Seoul Economic Daily spot-market reporting,2026-09-01,
 2026-12-04,memoryindex,HBM4-48G,48,3485,72.6,USD / stack,-0.86,-0.76,0,TrendForce citing Seoul Economic Daily spot-market reporting,2026-09-01,
+2026-12-05,memoryindex,HBM3-24G,24,199.71,8.32,USD / stack,-0.34,-0.04,4,Silicon Analysts HBM pricing table,2026-07,
+2026-12-05,memoryindex,HBM3E-36G,36,2103,58.42,USD / stack,0.07,0.33,14,TrendForce citing Seoul Economic Daily spot-market reporting,2026-09-01,
+2026-12-05,memoryindex,HBM4-48G,48,3477,72.44,USD / stack,-0.24,-1.51,0,TrendForce citing Seoul Economic Daily spot-market reporting,2026-09-01,
