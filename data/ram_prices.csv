@@ -793,3 +793,5 @@ date,source,category,avg_price,min_price,max_price,sample_count
 2026-12-07,ramradar,DDR5,21.38,14.38,34.37,221
 2026-12-08,ramradar,DDR4,8.89,5.76,15.6,104
 2026-12-08,ramradar,DDR5,21.3,14.56,34.37,221
+2026-12-09,ramradar,DDR4,8.94,5.63,15.61,103
+2026-12-09,ramradar,DDR5,21.22,14.06,34.33,222
