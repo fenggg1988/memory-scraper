@@ -185,3 +185,6 @@ date,source,item,capacity_gb,price_usd,price_per_gb,unit,change_pct,week_high,we
 2026-12-20,trendforce,NAND-128Gb-TLC,16,9.967,0.62,USD / die,0,15,8,2026-12-07 14:40,
 2026-12-20,trendforce,NAND-256Gb-TLC,32,12.696,0.4,USD / die,-23.73,15.5,8.5,2026-12-07 14:40,
 2026-12-20,trendforce,NAND-512Gb-TLC,64,10.069,0.16,USD / die,-20.46,15,8,2026-12-07 14:40,
+2026-12-21,trendforce,NAND-128Gb-TLC,16,9.967,0.62,USD / die,0,15,8,2026-12-07 14:40,
+2026-12-21,trendforce,NAND-256Gb-TLC,32,12.696,0.4,USD / die,-23.73,15.5,8.5,2026-12-07 14:40,
+2026-12-21,trendforce,NAND-512Gb-TLC,64,10.069,0.16,USD / die,-20.46,15,8,2026-12-07 14:40,
